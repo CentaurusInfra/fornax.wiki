@@ -4,7 +4,7 @@
 * Launch a ubuntu vm on AWS (default setting)
 * Generate a RSA key pair or reuse the existing key pair
 * Download the private key
-* Suggest moving the key under 'C:\Users\<username>\.ssh\', otherwise may cause issues when connecting
+* Suggest moving the key under `C:\Users\<username>\.ssh\`, otherwise may cause issues when connecting
 
 ## Install remote support package 'Remote Development'
 * Open Visual Studio Code (VSC) locally
