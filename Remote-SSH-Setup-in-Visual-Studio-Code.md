@@ -63,7 +63,6 @@ Host <alias>
 
 ## Debugging as root setup
 * Open a terminal
-* Run `sudo dlv-dap dap -l='127.0.0.1:2345' --only-same-user=false`, where `2345` can be any unused port.
 * Run `sudo ln -s /usr/local/go/bin/go /usr/bin/go`
 * Edit `launch.json` following the below example:
 ```
@@ -76,11 +75,12 @@ Host <alias>
             "request": "launch",
             "mode": "debug", // builds and launches, or use `exec` to executes precompiled binary
             "host": "127.0.0.1",
-            "port": 2345,
+            "port": 2345, //2345 can be any unused port
             "program": "${workspaceFolder}/<filename>.go"
         }
     ]
 }
 ```
+* Run `sudo dlv-dap dap -l='127.0.0.1:2345' --only-same-user=false`, where `2345` can be any unused port.
 * Set breakpoints in the code, and run.
 * [Reference](https://github.com/golang/vscode-go/issues/558)
