@@ -56,7 +56,30 @@ Host <alias>
 * Creat a new file and put some test code
 * Open a new terminal and run the code
 
-## Debug environment setup
+## Debugging setup
 * Press F5, click 'create a launch json file'
 * In the 'program' field, change to `"${workspaceFolder}/<filename>.go"`
+* Set breakpoints in the code, and run.
+
+## Debugging as root setup
+* Open a terminal
+* Run `sudo dlv-dap dap -l='127.0.0.1:2345' --only-same-user=false`, where `2345` can be any unused port.
+* Run `sudo ln -s /usr/local/go/bin/go /usr/bin/go`
+* Edit `launch.json` following the below example:
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Package",
+            "type": "go",
+            "request": "launch",
+            "mode": "debug", // builds and launches, or use `exec` to executes precompiled binary
+            "host": "127.0.0.1",
+            "port": 2345,
+            "program": "${workspaceFolder}/<filename>.go"
+        }
+    ]
+}
+```
 * Set breakpoints in the code, and run.
