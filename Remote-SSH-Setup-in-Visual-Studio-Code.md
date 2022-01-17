@@ -81,6 +81,6 @@ Host <alias>
     ]
 }
 ```
-* Run `sudo <go/bin directory>/dlv-dap dap -l='127.0.0.1:2345' --only-same-user=false`, where `2345` can be any unused port.
+* Run `sudo <go/bin directory>/dlv-dap dap -l='127.0.0.1:2345' --only-same-user=false --check-go-version=false`, where `2345` can be any unused port.
 * Set breakpoints in the code, and run.
 * [Reference](https://github.com/golang/vscode-go/issues/558)
