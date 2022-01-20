@@ -1,4 +1,4 @@
-# Remote SSH Setup in Visual Studio Code
+# Remote SSH/Debugging in Visual Studio Code
 
 ## Launch a vm (instance) on AWS
 * Launch a ubuntu vm on AWS (default setting)
